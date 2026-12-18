@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kabridahar University</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f6fb;
+      color: #1d2939;
+      line-height: 1.6;
+    }
+    header {
+      background: #123d70;
+      color: white;
+      text-align: center;
+      padding: 28px 16px;
+    }
+    .mark {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 12px;
+      border: 3px solid #f4c542;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      font-size: 25px;
+      font-weight: bold;
+      color: #f4c542;
+    }
+    header h1 { margin: 5px 0; font-size: 27px; }
+    header p { margin: 4px 0; color: #e5edf8; }
+    nav {
+      background: #0b2c52;
+      padding: 12px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    main { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+    .welcome {
+      background: white;
+      padding: 24px;
+      border-radius: 12px;
+      box-shadow: 0 3px 14px rgba(20, 45, 80, .08);
+    }
+    h2 { color: #123d70; margin-top: 0; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-top: 18px;
+    }
+    .card {
+      background: white;
+      padding: 18px;
+      border-radius: 10px;
+      border-top: 4px solid #f4c542;
+      box-shadow: 0 3px 12px rgba(20, 45, 80, .06);
+    }
+    .card h3 { color: #123d70; margin: 0 0 8px; }
+    footer {
+      margin-top: 30px;
+      background: #123d70;
+      color: white;
+      text-align: center;
+      padding: 18px;
+      font-size: 14px;
+    }
+    @media (max-width: 480px) {
+      header h1 { font-size: 22px; }
+      nav a { display: inline-block; margin: 5px 7px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="mark" aria-label="KDU initials">KDU</div>
+    <h1>Kabridahar University</h1>
+    <p>Welcome to our university website</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main id="home">
+    <section class="welcome" id="about">
+      <h2>Welcome to Kabridahar University</h2>
+      <p>
+        Kabridahar University is a place for learning, discovery, and personal
+        development. This sample webpage introduces the university and provides
+        a simple starting point for a student web-design project.
+      </p>
+      <p>
+        Students can use this page as a basic example of how HTML structures
+        content and CSS makes a website attractive and responsive.
+      </p>
+    </section>
+
+    <section id="programs" class="cards" aria-label="Website sections">
+      <article class="card">
+        <h3>Education</h3>
+        <p>Learning, knowledge, and academic development.</p>
+      </article>
+      <article class="card">
+        <h3>Technology</h3>
+        <p>Building digital skills and exploring new ideas.</p>
+      </article>
+      <article class="card">
+        <h3>Student Life</h3>
+        <p>Taking part in campus activities and student communities.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>&copy; 2026 Kabridahar University — Student HTML/CSS practice project</p>
+    <p>Replace this line with the university's verified contact information.</p>
+  </footer>
+</body>
+</html>
